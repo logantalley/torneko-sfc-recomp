@@ -1,0 +1,15 @@
+/src/gen/
+/recomp/funcs.h
+*.sfc
+*.smc
+*.srm
+/build/
+/build-*/
+/dist/
+/saves/
+/rom_probe.json
+/rom.cfg
+/keybinds.ini
+/config.ini
+/input.ini
+.DS_Store
